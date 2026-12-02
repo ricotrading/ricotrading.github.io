@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>7 dni w grupie za 0 zł</title>
+<meta name="description" content="Zamknięta grupa tradingowa: lekcje od zera, analizy na żywo, ekipa. 7 dni za darmo.">
+<meta property="og:title" content="7 dni w zamkniętej grupie tradingowej za 0 zł">
+<meta property="og:description" content="Zobacz od środka, jak pracujemy z ekipą na co dzień.">
+<meta property="og:image" content="m/portret.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060B18;--ink:#F5F7FB;--mut:rgba(214,224,245,.68);--blue:#2F5BFF;--acc:#3D6BFF;--red:#FF3B4E;--line:rgba(214,224,245,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.A{font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.005em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.k{font-weight:800;font-size:12px;letter-spacing:.24em;color:var(--mut);text-transform:uppercase}
+.o{color:transparent;-webkit-text-stroke:1.5px var(--ink)}.red{color:var(--acc)}
+.row{white-space:nowrap;overflow:hidden;line-height:.86}
+.row>div{display:inline-block;animation:mq var(--d,22s) linear infinite}
+.row.rev>div{animation-direction:reverse}
+@keyframes mq{to{transform:translateX(-50%)}}
+.hero{position:relative;min-height:100svh;padding:22px 0 40px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;isolation:isolate}
+.hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.22;filter:grayscale(.4) contrast(1.1)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,11,24,.4),var(--bg) 92%)}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:13px;letter-spacing:.16em;padding-bottom:18px;width:100%}
+.live{white-space:nowrap;display:inline-flex;gap:8px;align-items:center;font-size:12px;letter-spacing:.14em;color:var(--mut)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,59,78,.7)}70%,100%{box-shadow:0 0 0 10px rgba(255,59,78,0)}}
+.r1{font-size:clamp(64px,11vw,150px)}
+.r2{font-size:clamp(28px,4.4vw,62px);margin-top:6px;color:var(--mut)}
+.vt{display:block;width:100%;max-width:1150px;margin:8px auto 0;aspect-ratio:1600/430}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start;margin-top:26px;width:100%}
+.lead{font-size:20px;line-height:1.5;color:var(--mut);margin:0;max-width:540px}
+.lead b{color:var(--ink);font-weight:700}
+.card{padding:24px;border-radius:20px;background:rgba(10,18,40,.86);border:1px solid var(--line);backdrop-filter:blur(14px)}
+.card h3{margin:0 0 4px;font-size:21px}.card p{margin:0 0 16px;color:var(--mut);font-size:15px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.cd div{border:1px solid var(--line);border-radius:12px;padding:10px 4px;text-align:center}
+.cd b{display:block;font:400 30px/1 Anton,Impact,sans-serif}.cd small{font-size:10px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+input[type=text],input[type=email]{width:100%;padding:15px;margin-bottom:10px;border-radius:12px;border:1px solid var(--line);background:#081024;color:var(--ink);font:inherit;font-size:16px;outline:none;transition:border .2s}
+input:focus{border-color:var(--blue)}
+label.ok{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.4;color:var(--mut);margin:6px 0 14px}
+label.ok input{margin-top:2px;accent-color:var(--blue)}
+.btn{display:block;width:100%;padding:18px;border:0;border-radius:12px;font:400 22px/1 Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;text-align:center;text-decoration:none;color:#fff;background:var(--red);cursor:pointer;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#FF5263}.btn:active{transform:scale(.98)}
+.note{margin-top:10px;font-size:12px;color:var(--mut);text-align:center}
+.done{display:none;text-align:center;padding:18px 0}.done .A{font-size:42px;margin:6px 0}
+section{padding:110px 0;position:relative}
+h2{font:400 clamp(44px,7vw,96px)/.9 Anton,Impact,sans-serif;text-transform:uppercase;margin:12px 0 36px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+.who{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.who img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block}
+.who p{font-size:19px;line-height:1.6;color:var(--mut);margin:0 0 16px}.who p b{color:var(--ink)}
+.pv{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#111}
+.pv video{width:100%;height:100%;object-fit:cover;display:block}
+.ig{display:inline-block;margin-top:10px;padding:14px 20px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;transition:border-color .2s}
+.ig:hover{border-color:var(--ink)}
+.src b{color:var(--ink)}
+.src{color:var(--mut);font-size:17px;margin:-14px 0 30px;max-width:620px;line-height:1.5}
+.tp{display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--mut);margin:-14px 0 30px}
+.stars,.st{color:#00B67A;letter-spacing:2px}.stars{font-size:22px}
+.rev{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:24px}
+.rev figure{margin:0;padding:24px;border-radius:18px;border:1px solid var(--line);background:rgba(8,16,36,.6)}
+.rev blockquote{margin:10px 0 14px;font-size:17px;line-height:1.55}
+.rev figcaption{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.rev{grid-template-columns:1fr}}
+.tpm{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:12px;font-size:13px;color:var(--mut);text-decoration:none}.tpm .stars{font-size:15px}
+.path{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.path li{display:grid;grid-template-columns:200px 1fr;gap:6px 30px;padding:26px 0;border-bottom:1px solid var(--line)}
+.path b{grid-row:span 2;font:400 26px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;color:var(--acc)}
+.path h4{margin:0;font-size:20px}.path p{margin:0;color:var(--mut);line-height:1.6;max-width:640px}
+@media(max-width:700px){.path li{grid-template-columns:1fr}.path b{grid-row:auto;font-size:20px}}
+.wide .m.full{grid-column:1/-1;aspect-ratio:3/2}
+.lbl{display:block;margin-top:5px;font-weight:600;font-size:10px;letter-spacing:.12em;color:var(--mut);text-transform:uppercase}
+.daily{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.m.d:after{background:linear-gradient(180deg,rgba(6,11,24,.55),transparent 30%,transparent 70%,rgba(6,11,24,.75))}
+.chip{position:absolute;z-index:2;left:12px;top:12px;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:99px;background:rgba(6,11,24,.72);backdrop-filter:blur(8px);border:1px solid var(--line);font-size:12px;font-weight:700;letter-spacing:.04em}
+.lv{width:7px;height:7px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
+.spark{position:absolute;z-index:2;left:12px;right:12px;bottom:14px;width:calc(100% - 24px);height:auto;color:var(--acc);stroke-dasharray:320;stroke-dashoffset:320;animation:draw 3.2s ease-out infinite}
+@keyframes draw{0%{stroke-dashoffset:320}60%,100%{stroke-dashoffset:0}}
+@media(max-width:860px){.daily{grid-template-columns:repeat(4,70%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.daily .m{scroll-snap-align:start}}
+.g6{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:left}
+.fd{grid-row:span 2;border-color:rgba(61,107,255,.45);background:linear-gradient(180deg,rgba(47,91,255,.18),rgba(8,16,36,.85))}
+.fd h4{font-size:24px}
+.tag2{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.f .q{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink);font-style:italic}.f .q span{display:block;margin-top:6px;font-style:normal;font-size:12px;color:var(--mut)}
+@media(max-width:860px){.g6{grid-template-columns:1fr}.fd{grid-row:auto}}
+.daily .m{aspect-ratio:9/15;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.45)}
+.daily .m video{filter:saturate(.82) contrast(1.06) brightness(.95)}
+.daily .m:nth-child(even){margin-top:48px}
+.cap{position:absolute;z-index:2;left:14px;bottom:14px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,247,251,.86)}
+@media(max-width:860px){.daily .m:nth-child(even){margin-top:0}}
+.sig{font:400 28px Anton,sans-serif;text-transform:uppercase;margin-top:22px}
+.gl{overflow:hidden;background:radial-gradient(55% 60% at 50% 50%,#0e1d4a,var(--bg) 72%)}
+.gl canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(1000px,150vw);height:min(1000px,150vw);z-index:0;pointer-events:none}
+.gl .wrap{position:relative;z-index:1;text-align:center}
+.mk{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 50px}
+.mk span{padding:10px 16px;border:1px solid var(--line);border-radius:99px;background:rgba(6,11,24,.6);backdrop-filter:blur(6px);font-weight:700;font-size:14px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.f{padding:24px 20px;border-radius:18px;background:rgba(8,16,36,.78);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.f .n{font:400 46px/1 Anton,sans-serif;color:transparent;-webkit-text-stroke:1px rgba(245,246,248,.45)}
+.f h4{font-size:19px;margin:12px 0 8px}.f p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.media{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.m{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111}
+.m video,.m img{width:100%;height:100%;object-fit:cover;display:block}
+.m:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(6,11,24,.9))}
+.m b{position:absolute;left:14px;right:14px;bottom:14px;z-index:1;font-size:15px;line-height:1.3}
+.wide{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.wide .m{aspect-ratio:4/3}
+.no{display:grid;grid-template-columns:repeat(2,1fr);column-gap:40px;border-top:1px solid var(--line)}
+.no>div{padding:26px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline}
+.no .x{font:400 30px Anton,sans-serif;color:var(--acc);min-width:28px}
+.no h4{margin:0 0 6px;font-size:19px}.no p{margin:0;color:var(--mut);line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.s{padding:26px;border-radius:18px;border:1px solid var(--line)}
+.s .A{font-size:58px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--ink)}
+.s h4{font-size:20px;margin:12px 0 6px}.s p{margin:0;color:var(--mut);line-height:1.5}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;font-weight:800;font-size:18px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--acc);font-size:24px;transition:transform .3s}details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);line-height:1.6;margin:12px 0 0}
+.final{text-align:center;overflow:hidden;padding-bottom:80px}
+.final .big{font-size:clamp(80px,16vw,230px)}
+.final .btn{max-width:420px;margin:34px auto 0}
+footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240,.42);text-align:center}
+.mob{display:none}
+@media(max-width:860px){
+ .hgrid,.who{grid-template-columns:1fr;gap:26px}
+ .g4{grid-template-columns:1fr 1fr}
+ .media{grid-template-columns:repeat(4,70%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.media .m{scroll-snap-align:start}
+ .wide,.no,.steps{grid-template-columns:1fr}
+ section{padding:70px 0}
+ .mob{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;width:auto;transform:translateY(150%);transition:transform .4s}
+ .mob.show{transform:none}
+}
+@media(max-width:600px){.vt{width:140%;max-width:none;margin-left:-20%}}
+@media(max-width:480px){.g4{grid-template-columns:1fr}.lead{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <video class="bgv" src="m/hero.mp4" autoplay muted loop playsinline></video>
+  <div class="wrap top"><span>RICO FX <span class="lbl">Reklama · niezależny dystrybutor JIFU</span></span><span class="live"><span class="dot"></span>START W SOBOTĘ</span></div>
+  <div class="row A r1" style="--d:26s"><div>7 dni w grupie · <span class="o">trading od środka</span> · 7 dni w grupie · <span class="o">trading od środka</span> ·&nbsp;</div></div>
+  <canvas class="vt" id="vt" width="1600" height="430" aria-label="0 zł"></canvas>
+  <div class="row rev A r2" style="--d:30s"><div><span class="red">lekcje od zera</span> · analizy na żywo · <span class="o">ekipa</span> · eventy · <span class="red">lekcje od zera</span> · analizy na żywo · <span class="o">ekipa</span> · eventy ·&nbsp;</div></div>
+  <div class="wrap hgrid">
+    <p class="lead">Zamknięta grupa tradingowa. Przez 7 dni zobaczysz od środka, jak pracujemy: <b>lekcje i analizy rynku na żywo, grupa i ludzie, którzy robią to codziennie.</b> Za darmo i bez podawania karty.</p>
+    <form class="card" id="f" onsubmit="return go(event)">
+      <div class="form">
+        <h3>Zapisz się na 7 dni</h3>
+        <p>Wpisz maila. Od razu dostaniesz plan tygodnia, a przed startem link do live'a.</p>
+        <div class="cd"><div><b id="d">0</b><small>dni</small></div><div><b id="h">0</b><small>godz</small></div><div><b id="mi">0</b><small>min</small></div><div><b id="se">0</b><small>sek</small></div></div>
+        <input type="text" name="name" placeholder="Imię" autocomplete="given-name" required>
+        <input type="email" name="email" placeholder="E-mail" autocomplete="email" required>
+        <label class="ok"><input type="checkbox" required>Zgadzam się na maile od RICO FX (link do grupy i materiały). Mogę wypisać się w każdej chwili.</label>
+        <button class="btn" type="submit">Wchodzę za 0 zł</button>
+        <div class="note">Bez karty. Bez zobowiązań.</div>
+        <a class="tpm" href="https://pl.trustpilot.com/review/takeprofitcrew.pl" target="_blank" rel="noopener"><span class="stars">★★★★★</span> 4,9 na Trustpilot · 445 opinii</a>
+      </div>
+      <div class="done"><div class="A">Jesteś zapisany</div><p>Sprawdź maila, już leci wiadomość z planem na sobotę. Nie widzisz? Zajrzyj do spamu albo do zakładki „Oferty”.</p></div>
+    </form>
+  </div>
+</header>
+
+<section>
+  <div class="wrap who">
+    <div class="pv rv"><video src="m/rico.mp4" poster="m/rico_poster.jpg" autoplay muted loop playsinline></video></div>
+    <div>
+      <div class="k rv">Lider społeczności</div>
+      <h2 class="rv">Jakub<br>„Rico” <span class="red">Rapel</span></h2>
+      <p class="rv">Tę społeczność buduję ja. Lekcje, analizy i pomoc dla nowych osób robię z ekipą, którą sam zebrałem.</p>
+      <p class="rv">Zanim zostawisz maila, sprawdź, kim jestem i co publikuję.</p>
+      <p class="rv">Masz pytanie przed zapisem? Napisz do mnie na Instagramie.</p>
+      <a class="ig rv" href="https://www.instagram.com/jakubricorapel/" target="_blank" rel="noopener">@jakubricorapel na Instagramie →</a>
+    </div>
+  </div>
+</section>
+
+<section class="gl">
+  <canvas id="gc" width="1000" height="1000"></canvas>
+  <div class="wrap">
+    <div class="k rv">Co jest w środku</div>
+    <h2 class="rv">Wszystko,<br><span class="o">czego używamy</span></h2>
+    <p class="src rv" style="margin-left:auto;margin-right:auto">W darmowym tygodniu zobaczysz od środka, jak z tego korzystamy.</p>
+    <div class="g6">
+      <div class="f fd rv"><div class="tag2">Discord</div><h4>Społeczność, w której ktoś odpowiada</h4><p>Pytasz na grupie i dostajesz odpowiedź od ludzi, którzy tradują na co dzień. Nieważne, czy jest południe, czy późny wieczór.</p><p class="q">„Super grupa na Discordzie, gdzie można liczyć na realną pomoc.” <span>Ania, Trustpilot</span></p></div>
+      <div class="f rv"><div class="tag2">Lekcje</div><h4>Codziennie na żywo, po polsku</h4><p>Lekcje na żywo od poniedziałku do piątku, a do tego codzienne spotkania na Discordzie i Zoomie według stałego grafiku. Lekcje są nagrywane, więc obejrzysz je, kiedy masz czas.</p></div>
+      <div class="f rv"><div class="tag2">Analizy</div><h4>Gotowe analizy rynku</h4><p>Codziennie dostajesz analizy z poziomami: gdzie wejść, gdzie się zabezpieczyć i gdzie wziąć zysk. Razem z wyjaśnieniem, skąd się wzięły.</p></div>
+      <div class="f rv"><div class="tag2">Skanery</div><h4>Programy, które obserwują rynek</h4><p>Skanery pokazują na wykresie, w którą stronę idzie cena. Uczysz się z nich korzystać krok po kroku.</p></div>
+      <div class="f rv"><div class="tag2">Telefon</div><h4>Wszystko w aplikacji</h4><p>Wykresy, powiadomienia o analizach i lekcje na żywo masz w telefonie.</p></div>
+      <div class="f rv"><div class="tag2">Pomoc</div><h4>Nie zostajesz sam</h4><p>Społeczność pomaga od pierwszego dnia. Po dołączeniu na stałe dostajesz też swoich asystentów i mentora.</p></div>
+    </div>
+    <div class="mk rv" style="margin:34px 0 0"><span>Forex</span><span>Złoto</span><span>Indeksy</span><span>Krypto</span><span>Ropa</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="k rv">Na co dzień</div>
+    <h2 class="rv">Wykresy, Zoomy<br><span class="red">i rozmowy</span></h2>
+    <p class="src rv">Tak wygląda nasza codzienna praca: siedzimy przy rynku, robimy spotkania online i odpowiadamy ludziom z grupy.</p>
+    <div class="daily">
+      <div class="m d rv"><video src="m/d_wykres.mp4" autoplay muted loop playsinline></video><span class="cap">Rynek</span></div>
+      <div class="m d rv"><video src="m/d_zoom.mp4" autoplay muted loop playsinline></video><span class="cap">Spotkanie online</span></div>
+      <div class="m d rv"><video src="m/d_biurko.mp4" autoplay muted loop playsinline></video><span class="cap">Plan na sesję</span></div>
+      <div class="m d rv"><video src="m/d_zoom2.mp4" autoplay muted loop playsinline></video><span class="cap">Lekcja</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="k rv">Z naszych spotkań</div>
+    <h2 class="rv">Zajęcia<br><span class="red">na żywo</span></h2>
+    <p class="src rv">Wszystkie nagrania i zdjęcia na tej stronie są z naszych zajęć i spotkań. Żadnych zdjęć ze stocku.</p>
+    <div class="media">
+      <div class="m rv"><video src="m/scena.mp4" autoplay muted loop playsinline></video></div>
+      <div class="m rv"><video src="m/ekran.mp4" autoplay muted loop playsinline></video></div>
+      <div class="m rv"><video src="m/laptopy.mp4" autoplay muted loop playsinline></video></div>
+      <div class="m rv"><video src="m/sala2.mp4" autoplay muted loop playsinline></video></div>
+    </div>
+    <div class="wide">
+      <div class="m rv full"><img src="m/event.jpg" alt="Zdjęcie grupowe uczestników spotkania" loading="lazy"></div>
+      
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="k rv">Opinie na Trustpilot</div>
+    <h2 class="rv">4,9 / 5<br><span class="o">z 445 opinii</span></h2>
+    <div class="tp rv"><span class="stars">★★★★★</span><span>96% ocen to 5 gwiazdek · opinie o naszej akademii Take Profit Crew</span></div>
+    <div class="rev">
+      <figure class="rv"><div class="st">★★★★★</div><blockquote>„Przede wszystkim realna nie żaden fake. (…) Dla ludzi co nigdy nic zwiazanego nie mieli z tradingiem wszystko wytlumaczone pieknie.”</blockquote><figcaption>Kamil Szymocha · zweryfikowany · 14.11.2026</figcaption></figure>
+      <figure class="rv"><div class="st">★★★★★</div><blockquote>„Mogę śmiało polecić każdemu, kto chce sobie dorobić do wypłaty ale trzeba mieć trochę wolnego czasu i cierpliwość bo to nie jest tak że odrazu się zarabia miliony. Wszyscy bardzo pomocni zawsze odpowiadają na pytania i pomagają.”</blockquote><figcaption>Krzysztof Zając · zweryfikowany · 8.11.2026</figcaption></figure>
+      <figure class="rv"><div class="st">★★★★★</div><blockquote>„Materiały tłumaczą mechanizmy działania rynku od zera, więc nie dostaje się tylko gotowych typów.”</blockquote><figcaption>Ania · 2.12.2026</figcaption></figure>
+      <figure class="rv"><div class="st">★★★★★</div><blockquote>„Świetna społeczność, super edukatorzy, mocny nacisk na naukę tradingu bez konieczności działania marketingowo.”</blockquote><figcaption>Mateusz · zweryfikowany · 26.11.2026</figcaption></figure>
+    </div>
+    <a class="ig rv" href="https://pl.trustpilot.com/review/takeprofitcrew.pl" target="_blank" rel="noopener">Przeczytaj wszystkie opinie na Trustpilot →</a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="k rv">Uczciwie, zanim się zapiszesz</div>
+    <h2 class="rv">Czego<br><span class="o">nie obiecujemy</span></h2>
+    <div class="no">
+      <div class="rv"><span class="x">×</span><span><h4>Zysków</h4><p>Trading jest ryzykowny i część osób traci pieniądze. Uczymy, jak to ryzyko ograniczać.</p></span></div>
+      <div class="rv"><span class="x">×</span><span><h4>Klikania bez zrozumienia</h4><p>Analizy dostajesz z wyjaśnieniem. Masz rozumieć, dlaczego wchodzisz, a decyzję podejmujesz sam.</p></span></div>
+      <div class="rv"><span class="x">×</span><span><h4>Szybkich pieniędzy</h4><p>Nauka zajmuje miesiące. W 7 dni zobaczysz, czy taki sposób pracy ci pasuje.</p></span></div>
+      <div class="rv"><span class="x">×</span><span><h4>Opłat z zaskoczenia</h4><p>Nie podajesz karty, więc po 7 dniach nic nie pobierze się samo.</p></span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="k rv">Jeśli zostaniesz po 7 dniach</div>
+    <h2 class="rv">Pełna<br><span class="o">współpraca</span></h2>
+    <p class="src rv"><b>To dostajesz dopiero po dołączeniu na stałe, nie w darmowym tygodniu.</b> Wtedy każdy dostaje swoich ludzi, którzy go prowadzą, a tempo i plan ustalamy pod niego.</p>
+    <ol class="path">
+      <li class="rv"><b>Dzień pierwszy</b><h4>Kurs na start i dwóch asystentów</h4><p>Dostajesz kurs Road to Glory: sześć krótkich rozdziałów, od nastawienia, przez obsługę programu, po korzystanie z gotowych podpowiedzi. Od razu przydzielamy ci dwóch asystentów, którzy cię prowadzą.</p></li>
+      <li class="rv"><b>Po kursie</b><h4>Rozmowa i plan</h4><p>Siadamy razem na rozmowę i ustalamy plan. Robisz kilka transakcji na wirtualnych pieniądzach, bez ryzyka. Dopiero potem wspólnie decydujemy, czy to moment na prawdziwe pieniądze. Nie wcześniej.</p></li>
+      <li class="rv"><b>Na co dzień</b><h4>Grupa i mentor</h4><p>Masz dostęp do naszych grup na Discordzie i Messengerze, gdzie zawsze ktoś odpowie na pytanie. Do tego spotkania jeden na jeden z mentorem.</p></li>
+      <li class="rv"><b>Lekcje</b><h4>Na żywo i z nagrań</h4><p>Lekcje na żywo od poniedziałku do piątku, po polsku, plus codzienne spotkania na Discordzie i Zoomie. Lekcje są nagrywane, więc obejrzysz je, kiedy masz czas.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="k rv">Jak się zapisać</div>
+    <h2 class="rv">3 kroki</h2>
+    <div class="steps">
+      <div class="s rv"><div class="A">01</div><h4>Wpisz maila</h4><p>Imię i e-mail w formularzu na górze.</p></div>
+      <div class="s rv"><div class="A">02</div><h4>Sprawdź maila</h4><p>Od razu dostajesz plan tygodnia, a w sobotę przed 20:00 link do live'a.</p></div>
+      <div class="s rv"><div class="A">03</div><h4>Wchodzisz w sobotę o 20:00</h4><p>Przez 7 dni jesteś w grupie. Potem decydujesz, czy zostajesz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap" style="max-width:780px">
+    <div class="k rv">Pytania</div>
+    <h2 class="rv">Zanim zapytasz</h2>
+    <details class="rv"><summary>Czy to naprawdę za darmo?</summary><p>Tak. 7 dni za 0 zł i nie podajesz karty.</p></details>
+    <details class="rv"><summary>Co się dzieje po 7 dniach?</summary><p>Możesz dołączyć na stałe. Wtedy dostajesz kurs na start, asystentów i mentora, tak jak opisaliśmy wyżej. Przed końcem tygodnia powiemy ci, ile to kosztuje. Jeśli nie chcesz zostać, nic nie robisz i nic się samo nie pobierze.</p></details>
+    <details class="rv"><summary>Nie mam pojęcia o tradingu. Dam radę?</summary><p>Tak. Lekcje zaczynają się od podstaw.</p></details>
+    <details class="rv"><summary>Gdzie to się odbywa?</summary><p>Online, w zamkniętej grupie. Link i instrukcję dostajesz mailem.</p></details>
+    <details class="rv"><summary>Czy obiecujecie zyski?</summary><p>Nie. Trading wiąże się z ryzykiem utraty kapitału i nikt uczciwy nie zagwarantuje ci zarobku.</p></details>
+    <details class="rv"><summary>Mogę z kimś porozmawiać przed zapisem?</summary><p>Tak. Napisz do mnie na Instagramie: <a href="https://www.instagram.com/jakubricorapel/" target="_blank" rel="noopener" style="color:inherit">@jakubricorapel</a>.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="row A big" style="--d:24s"><div>7 dni za <span class="red">0 zł</span> · <span class="o">start w sobotę</span> · 7 dni za <span class="red">0 zł</span> · <span class="o">start w sobotę</span> ·&nbsp;</div></div>
+  <div class="wrap"><a class="btn rv" href="#f">Wchodzę za 0 zł</a></div>
+</section>
+
+<footer class="wrap">RICO FX · Reklama. Niezależny dystrybutor JIFU. Materiały edukacyjne, nie porada inwestycyjna. Handel wiąże się z ryzykiem utraty kapitału.<br><a href="../privacy.html" style="color:inherit">Polityka prywatności</a></footer>
+
+<a class="btn mob" id="mc" href="#f">Wchodzę za 0 zł</a>
+<video id="mv" src="m/sala.mp4" autoplay muted loop playsinline style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"></video>
+
+<script>
+const T=new Date('2026-12-05T20:00:00+01:00').getTime();
+function tick(){let x=Math.max(0,T-Date.now())/1000;const p=v=>String(Math.floor(v)).padStart(2,'0');
+d.textContent=Math.floor(x/86400);h.textContent=p(x%86400/3600);mi.textContent=p(x%3600/60);se.textContent=p(x%60)}
+tick();setInterval(tick,1000);
+(()=>{const c=vt,x=c.getContext('2d'),v=mv,o=document.createElement('canvas');o.width=1600;o.height=430;const ox=o.getContext('2d');let ready=false;document.fonts.load('400 100px Anton').then(()=>ready=true);
+function txt(){x.font='400 450px Anton';x.textAlign='center';x.textBaseline='alphabetic'}
+(function f(){x.clearRect(0,0,1600,430);if(ready){x.save();txt();x.fillStyle='#fff';x.fillText('0 ZŁ',800,412);
+x.globalCompositeOperation='source-in';if(v.readyState>=2){const r=v.videoWidth/v.videoHeight,w=1600,hh=w/r;ox.drawImage(v,0,(430-hh)/2,w,hh);x.drawImage(o,0,0)}x.restore();
+x.save();txt();x.lineWidth=2;x.strokeStyle='rgba(120,150,255,.55)';x.strokeText('0 ZŁ',800,412);x.restore()}
+requestAnimationFrame(f)})()})();
+(()=>{const x=gc.getContext('2d'),N=1100,P=[];for(let i=0;i<N;i++){const y=1-i/(N-1)*2,r=Math.sqrt(1-y*y),t=i*2.39996;P.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+let a=0,vis=true;new IntersectionObserver(([e])=>vis=e.isIntersecting).observe(gc);
+(function f(){if(vis){x.clearRect(0,0,1000,1000);a+=.0025;const ca=Math.cos(a),sa=Math.sin(a),ct=Math.cos(.35),st=Math.sin(.35);
+for(const[px,py,pz]of P){let X=px*ca+pz*sa,Z=-px*sa+pz*ca,Y=py*ct-Z*st;Z=py*st+Z*ct;const s=380,dd=(Z+1.4)/2.4;x.fillStyle=`rgba(${110+90*dd|0},${150+60*dd|0},255,${.06+.7*dd*dd})`;x.beginPath();x.arc(500+X*s,500+Y*s,.6+1.7*dd,0,7);x.fill()}}
+requestAnimationFrame(f)})()})();
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),(i%4)*90);io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+new IntersectionObserver(([e])=>mc.classList.toggle('show',!e.isIntersecting)).observe(document.querySelector('.hero'));
+// zapis: MailerLite, grupa 7 dni grupa
+function go(e){e.preventDefault();const b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Zapisuję…';
+const d=new FormData();d.append('fields[name]',f.name.value.trim());d.append('fields[email]',f.email.value.trim());d.append('ml-submit','1');d.append('anticsrf','true');
+const U='https://assets.mailerlite.com/jsonp/2841165/forms/205755362122400809/subscribe';
+const back=m=>{b.disabled=false;b.textContent='Wchodzę za 0 zł';alert(m)};
+const ok=()=>{f.querySelector('.form').style.display='none';f.querySelector('.done').style.display='block'};
+fetch(U,{method:'POST',body:d}).then(r=>r.json()).then(j=>{if(j&&j.success===false)back('Sprawdź, czy mail jest wpisany poprawnie.');else ok()}).catch(()=>fetch(U,{method:'POST',body:d,mode:'no-cors'}).then(ok).catch(()=>back('Coś nie zadziałało. Spróbuj jeszcze raz za chwilę.')));return false}
+</script>
+</body>
+</html>
