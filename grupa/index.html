@@ -30,6 +30,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-sys
 .dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,59,78,.7)}70%,100%{box-shadow:0 0 0 10px rgba(255,59,78,0)}}
 .r1{font-size:clamp(64px,11vw,150px)}
+.row.r2{padding-top:.2em}
 .r2{font-size:clamp(28px,4.4vw,62px);margin-top:6px;color:var(--mut)}
 .vt{display:block;width:100%;max-width:1150px;margin:8px auto 0;aspect-ratio:1600/430}
 .hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start;margin-top:26px;width:100%}
@@ -126,7 +127,7 @@ summary:after{content:"+";color:var(--acc);font-size:24px;transition:transform .
 details p{color:var(--mut);line-height:1.6;margin:12px 0 0}
 .final{text-align:center;overflow:hidden;padding-bottom:80px}
 .final .big{font-size:clamp(80px,16vw,230px)}
-.final .btn{max-width:420px;margin:34px auto 0}
+.final .btn{max-width:420px;margin:34px auto 0}.final .btn.alt{margin-top:12px}
 footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240,.42);text-align:center}
 .mob{display:none}
 @media(max-width:860px){
@@ -141,32 +142,26 @@ footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240
 @media(max-width:600px){.vt{width:140%;max-width:none;margin-left:-20%}}
 @media(max-width:480px){.g4{grid-template-columns:1fr}.lead{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.btn.alt{background:var(--blue);margin-top:10px}.btn.alt:hover{background:#4B72FF}
 </style>
 </head>
 <body>
 
 <header class="hero">
   <video class="bgv" src="m/hero.mp4" autoplay muted loop playsinline></video>
-  <div class="wrap top"><span>RICO FX <span class="lbl">Reklama · niezależny dystrybutor JIFU</span></span><span class="live"><span class="dot"></span>START W SOBOTĘ</span></div>
+  <div class="wrap top"><span>RICO FX <span class="lbl">Reklama · niezależny dystrybutor JIFU</span></span><span class="live"><span class="dot"></span>NAPISZ DO MNIE</span></div>
   <div class="row A r1" style="--d:26s"><div>7 dni w grupie · <span class="o">trading od środka</span> · 7 dni w grupie · <span class="o">trading od środka</span> ·&nbsp;</div></div>
   <canvas class="vt" id="vt" width="1600" height="430" aria-label="0 zł"></canvas>
   <div class="row rev A r2" style="--d:30s"><div><span class="red">lekcje od zera</span> · analizy na żywo · <span class="o">ekipa</span> · eventy · <span class="red">lekcje od zera</span> · analizy na żywo · <span class="o">ekipa</span> · eventy ·&nbsp;</div></div>
   <div class="wrap hgrid">
     <p class="lead">Zamknięta grupa tradingowa. Przez 7 dni zobaczysz od środka, jak pracujemy: <b>lekcje i analizy rynku na żywo, grupa i ludzie, którzy robią to codziennie.</b> Za darmo i bez podawania karty.</p>
-    <form class="card" id="f" onsubmit="return go(event)">
-      <div class="form">
-        <h3>Zapisz się na 7 dni</h3>
-        <p>Wpisz maila. Od razu dostaniesz plan tygodnia, a przed startem link do live'a.</p>
-        <div class="cd"><div><b id="d">0</b><small>dni</small></div><div><b id="h">0</b><small>godz</small></div><div><b id="mi">0</b><small>min</small></div><div><b id="se">0</b><small>sek</small></div></div>
-        <input type="text" name="name" placeholder="Imię" autocomplete="given-name" required>
-        <input type="email" name="email" placeholder="E-mail" autocomplete="email" required>
-        <label class="ok"><input type="checkbox" required>Zgadzam się na maile od RICO FX (link do grupy i materiały). Mogę wypisać się w każdej chwili.</label>
-        <button class="btn" type="submit">Wchodzę za 0 zł</button>
+    <div class="card" id="f">
+        <h3>Chcesz wejść na tydzień za darmo?</h3>
+        <p>Odezwij się do mnie. Kliknij, a otworzy się rozmowa ze mną. Napisz „tydzień”, a powiem Ci, co dalej.</p>
+        <a class="btn" href="https://ig.me/m/jakub_rico_rapel" target="_blank" rel="noopener">Napisz na Instagramie</a><a class="btn alt" href="https://m.me/kuba.rapel" target="_blank" rel="noopener">Napisz na Messengerze</a>
         <div class="note">Bez karty. Bez zobowiązań.</div>
         <a class="tpm" href="https://pl.trustpilot.com/review/takeprofitcrew.pl" target="_blank" rel="noopener"><span class="stars">★★★★★</span> 4,9 na Trustpilot · 445 opinii</a>
-      </div>
-      <div class="done"><div class="A">Jesteś zapisany</div><p>Sprawdź maila, już leci wiadomość z planem na sobotę. Nie widzisz? Zajrzyj do spamu albo do zakładki „Oferty”.</p></div>
-    </form>
+    </div>
   </div>
 </header>
 
@@ -177,9 +172,9 @@ footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240
       <div class="k rv">Lider społeczności</div>
       <h2 class="rv">Jakub<br>„Rico” <span class="red">Rapel</span></h2>
       <p class="rv">Tę społeczność buduję ja. Lekcje, analizy i pomoc dla nowych osób robię z ekipą, którą sam zebrałem.</p>
-      <p class="rv">Zanim zostawisz maila, sprawdź, kim jestem i co publikuję.</p>
-      <p class="rv">Masz pytanie przed zapisem? Napisz do mnie na Instagramie.</p>
-      <a class="ig rv" href="https://www.instagram.com/jakubricorapel/" target="_blank" rel="noopener">@jakubricorapel na Instagramie →</a>
+      <p class="rv">Zanim napiszesz, sprawdź, kim jestem i co publikuję.</p>
+      <p class="rv">Masz pytanie? Napisz do mnie na Instagramie.</p>
+      <a class="ig rv" href="https://www.instagram.com/jakub_rico_rapel/" target="_blank" rel="noopener">@jakub_rico_rapel na Instagramie →</a>
     </div>
   </div>
 </section>
@@ -251,7 +246,7 @@ footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240
 
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="k rv">Uczciwie, zanim się zapiszesz</div>
+    <div class="k rv">Uczciwie, zanim napiszesz</div>
     <h2 class="rv">Czego<br><span class="o">nie obiecujemy</span></h2>
     <div class="no">
       <div class="rv"><span class="x">×</span><span><h4>Zysków</h4><p>Trading jest ryzykowny i część osób traci pieniądze. Uczymy, jak to ryzyko ograniczać.</p></span></div>
@@ -278,12 +273,12 @@ footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240
 
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="k rv">Jak się zapisać</div>
+    <div class="k rv">Jak wejść</div>
     <h2 class="rv">3 kroki</h2>
     <div class="steps">
-      <div class="s rv"><div class="A">01</div><h4>Wpisz maila</h4><p>Imię i e-mail w formularzu na górze.</p></div>
-      <div class="s rv"><div class="A">02</div><h4>Sprawdź maila</h4><p>Od razu dostajesz plan tygodnia, a w sobotę przed 20:00 link do live'a.</p></div>
-      <div class="s rv"><div class="A">03</div><h4>Wchodzisz w sobotę o 20:00</h4><p>Przez 7 dni jesteś w grupie. Potem decydujesz, czy zostajesz.</p></div>
+      <div class="s rv"><div class="A">01</div><h4>Napisz do mnie</h4><p>Na Instagramie albo na Messengerze. Wystarczy słowo „tydzień”.</p></div>
+      <div class="s rv"><div class="A">02</div><h4>Chwilę pogadamy</h4><p>Odpowiem na pytania i ustalimy, kiedy zaczynasz.</p></div>
+      <div class="s rv"><div class="A">03</div><h4>Wchodzisz do grupy</h4><p>Przez 7 dni jesteś w grupie. Potem decydujesz, czy zostajesz.</p></div>
     </div>
   </div>
 </section>
@@ -295,27 +290,23 @@ footer{padding:30px 0 90px;font-size:11px;line-height:1.5;color:rgba(225,230,240
     <details class="rv"><summary>Czy to naprawdę za darmo?</summary><p>Tak. 7 dni za 0 zł i nie podajesz karty.</p></details>
     <details class="rv"><summary>Co się dzieje po 7 dniach?</summary><p>Możesz dołączyć na stałe. Wtedy dostajesz kurs na start, asystentów i mentora, tak jak opisaliśmy wyżej. Przed końcem tygodnia powiemy ci, ile to kosztuje. Jeśli nie chcesz zostać, nic nie robisz i nic się samo nie pobierze.</p></details>
     <details class="rv"><summary>Nie mam pojęcia o tradingu. Dam radę?</summary><p>Tak. Lekcje zaczynają się od podstaw.</p></details>
-    <details class="rv"><summary>Gdzie to się odbywa?</summary><p>Online, w zamkniętej grupie. Link i instrukcję dostajesz mailem.</p></details>
+    <details class="rv"><summary>Gdzie to się odbywa?</summary><p>Online, w zamkniętej grupie. Link i instrukcję dostajesz ode mnie w wiadomości.</p></details>
     <details class="rv"><summary>Czy obiecujecie zyski?</summary><p>Nie. Trading wiąże się z ryzykiem utraty kapitału i nikt uczciwy nie zagwarantuje ci zarobku.</p></details>
-    <details class="rv"><summary>Mogę z kimś porozmawiać przed zapisem?</summary><p>Tak. Napisz do mnie na Instagramie: <a href="https://www.instagram.com/jakubricorapel/" target="_blank" rel="noopener" style="color:inherit">@jakubricorapel</a>.</p></details>
+    <details class="rv"><summary>Mogę najpierw o coś zapytać?</summary><p>Tak. Napisz do mnie na Instagramie: <a href="https://ig.me/m/jakub_rico_rapel" target="_blank" rel="noopener" style="color:inherit">@jakub_rico_rapel</a> albo na <a href="https://m.me/kuba.rapel" target="_blank" rel="noopener" style="color:inherit">Messengerze</a>.</p></details>
   </div>
 </section>
 
 <section class="final">
-  <div class="row A big" style="--d:24s"><div>7 dni za <span class="red">0 zł</span> · <span class="o">start w sobotę</span> · 7 dni za <span class="red">0 zł</span> · <span class="o">start w sobotę</span> ·&nbsp;</div></div>
-  <div class="wrap"><a class="btn rv" href="#f">Wchodzę za 0 zł</a></div>
+  <div class="row A big" style="--d:24s"><div>7 dni za <span class="red">0 zł</span> · <span class="o">napisz do mnie</span> · 7 dni za <span class="red">0 zł</span> · <span class="o">napisz do mnie</span> ·&nbsp;</div></div>
+  <div class="wrap"><a class="btn" href="https://ig.me/m/jakub_rico_rapel" target="_blank" rel="noopener">Napisz na Instagramie</a><a class="btn alt" href="https://m.me/kuba.rapel" target="_blank" rel="noopener">Napisz na Messengerze</a></div>
 </section>
 
 <footer class="wrap">RICO FX · Reklama. Niezależny dystrybutor JIFU. Materiały edukacyjne, nie porada inwestycyjna. Handel wiąże się z ryzykiem utraty kapitału.<br><a href="../privacy.html" style="color:inherit">Polityka prywatności</a></footer>
 
-<a class="btn mob" id="mc" href="#f">Wchodzę za 0 zł</a>
+<a class="btn mob" id="mc" href="#f">Napisz do mnie</a>
 <video id="mv" src="m/sala.mp4" autoplay muted loop playsinline style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"></video>
 
 <script>
-const T=new Date('2026-12-05T20:00:00+01:00').getTime();
-function tick(){let x=Math.max(0,T-Date.now())/1000;const p=v=>String(Math.floor(v)).padStart(2,'0');
-d.textContent=Math.floor(x/86400);h.textContent=p(x%86400/3600);mi.textContent=p(x%3600/60);se.textContent=p(x%60)}
-tick();setInterval(tick,1000);
 (()=>{const c=vt,x=c.getContext('2d'),v=mv,o=document.createElement('canvas');o.width=1600;o.height=430;const ox=o.getContext('2d');let ready=false;document.fonts.load('400 100px Anton').then(()=>ready=true);
 function txt(){x.font='400 450px Anton';x.textAlign='center';x.textBaseline='alphabetic'}
 (function f(){x.clearRect(0,0,1600,430);if(ready){x.save();txt();x.fillStyle='#fff';x.fillText('0 ZŁ',800,412);
@@ -330,13 +321,6 @@ requestAnimationFrame(f)})()})();
 const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),(i%4)*90);io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 new IntersectionObserver(([e])=>mc.classList.toggle('show',!e.isIntersecting)).observe(document.querySelector('.hero'));
-// zapis: MailerLite, grupa 7 dni grupa
-function go(e){e.preventDefault();const b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Zapisuję…';
-const d=new FormData();d.append('fields[name]',f.name.value.trim());d.append('fields[email]',f.email.value.trim());d.append('ml-submit','1');d.append('anticsrf','true');
-const U='https://assets.mailerlite.com/jsonp/2841165/forms/205755362122400809/subscribe';
-const back=m=>{b.disabled=false;b.textContent='Wchodzę za 0 zł';alert(m)};
-const ok=()=>{f.querySelector('.form').style.display='none';f.querySelector('.done').style.display='block'};
-fetch(U,{method:'POST',body:d}).then(r=>r.json()).then(j=>{if(j&&j.success===false)back('Sprawdź, czy mail jest wpisany poprawnie.');else ok()}).catch(()=>fetch(U,{method:'POST',body:d,mode:'no-cors'}).then(ok).catch(()=>back('Coś nie zadziałało. Spróbuj jeszcze raz za chwilę.')));return false}
 </script>
 </body>
 </html>
